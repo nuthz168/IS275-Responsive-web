@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .showResult table,
+        .showResult td {
+            border: 1px solid black;
+        }
+
+        .showResult table {
+            border-collapse: collapse;
+        }
+    </style>
+</head>
+
+<body>
+    <table>
+        <tr>
+            <td> <label for="txtName"> Name: </label> </td>
+            <td><input type="text" id="txtName" value="Na manuth"></td>
+        </tr>
+        <tr>
+            <td> <label for="txtGender"> Gender: </label> </td>
+            <td>
+                <select id="txtGender">
+                    <option value="M"> Male </option>
+                    <option value="F"> Female </option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td> <label for="txtProduct"> Product: </label> </td>
+            <td>
+                <select id="txtProduct">
+                    <option value="CocaCola"> CocaCola </option>
+                    <option value="Pepsi"> Pepsi </option>
+                    <option value="Funta"> Funta </option>
+                    <option value="Sting"> Sting </option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td> <label for="txtUnitPrice"> Unit Price: </label> </td>
+            <td><input type="number" id="txtUnitPrice" value="8"></td>
+        </tr>
+        <tr>
+            <td> <label for="txtQty"> Qty: </label> </td>
+            <td><input type="number" id="txtQty" value="100"></td>
+        </tr>
+        <tr>
+            <td><input type="button" value="SHOW" onclick="show()"></td>
+        </tr>
+    </table>
+    <div class="showResult">
+        <table>
+            <tr>
+                <td colspan="2" style="text-align: center;"> Customer Name: <span id="showName"></span></td>
+            </tr>
+            <tr>
+                <td> Last Name: </td>
+                <td id="lName" style="width: 150px;"> </td>
+            </tr>
+            <tr>
+                <td> First Name: </td>
+                <td id="fName"> </td>
+            </tr>
+            <tr>
+                <td> Product: </td>
+                <td id="product"> </td>
+            </tr>
+            <tr>
+                <td> Unit Price: </td>
+                <td id="unitPrice"> </td>
+            </tr>
+            <tr>
+                <td> Qty: </td>
+                <td id="qty"> </td>
+            </tr>
+            <tr>
+                <td> Amount: </td>
+                <td id="amount"> </td>
+            </tr>
+            <tr>
+                <td> Discount: </td>
+                <td id="discount"> </td>
+            </tr>
+            <tr>
+                <td> Price After Discount: </td>
+                <td id="pad"> </td>
+            </tr>
+        </table>
+    </div>
+    <script>
+        function show() {
+            let txtName = document.getElementById("txtName").value;
+            let txtGender = document.getElementById("txtGender").value;
+            let txtProduct = document.getElementById("txtProduct").value;
+            let txtUnitPrice = Number(document.getElementById("txtUnitPrice").value);
+            let txtQty = Number(document.getElementById("txtQty").value);
+
+            if (txtGender == "M") document.getElementById("showName").innerHTML = "Mr." + txtName;
+            else document.getElementById("showName").innerHTML = "Miss." + txtName;
+
+            let = indeexOfSpace = txtName.indexOf(" ");
+            let lName = txtName.substr(0, indeexOfSpace);
+            let fName = txtName.substr(indeexOfSpace + 1);
+            let amount = txtUnitPrice * txtQty;
+            let discount;
+            if (txtQty >= 1000) discount = 25;
+            else if (txtQty => 550) discount = 20;
+            else if (txtQty => 400) discount = 18;
+            else if (txtQty => 250) discount = 15;
+            else if (txtQty => 100) discount = 10;
+            else discoun = 0;
+            pad = amount - ((amount * discount) / 100);
+
+            document.getElementById("product").innerHTML = txtProduct;
+            document.getElementById("unitPrice").innerHTML = txtUnitPrice;
+            document.getElementById("qty").innerHTML = txtQty;
+            document.getElementById("lName").innerHTML = lName;
+            document.getElementById("fName").innerHTML = fName;
+            document.getElementById("amount").innerHTML = amount + "$";
+            document.getElementById("discount").innerHTML = discount + "%";
+            document.getElementById("pad").innerHTML = pad + "$";
+
+
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 400px;
+        }
+
+        td {
+            border: 1px solid #000;
+            padding: 5px;
+        }
+
+        .col1 {
+            width: 200px;
+        }
+
+        .col2 {
+            width: 200px;
+        }
+
+        .colH {
+            text-align: center;
+        }
+
+        input {
+            width: 120px;
+        }
+
+        select {
+            width: 120px;
+        }
+    </style>
+</head>
+
+<body>
+    <label for="lblName">Name: </label>
+    <input type="text" id="txtName"><br>
+    <label for="lblGender">Gender: </label>
+    <select id="optGen" onchange="displayGen()">
+        <option value="x">Choose Gender</option>
+        <option value="m">Male</option>
+        <option value="f">Female</option>
+    </select><br><br>
+    <label for="lblName"><span id="lblProductName">CocaCola</span> Price</label><br>
+    <label for="lblProduct">Product: </label>
+    <select id="optProduct" onchange="displayProduct()">
+        <option value="CocaCola|8">CocaCola</option>
+        <option value="Pepsi|7.5">Pepsi</option>
+        <option value="Fanta|8.5">Fanta</option>
+        <option value="Sprite|9">Sprite</option>
+    </select><br>
+    <label for="lblUnitPrice">Unit Price: </label>
+    <input type="text" id="txtUnitPrice" inputmode="decimal">$
+    <br>
+    <label for="lblQuantity">Quantity: </label>
+    <input type="text" id="txtQuantity" inputmode="decimal">
+    <br>
+    <input type="button" value="SHOW" onclick="show()">
+    <table>
+        <tr>
+            <td>From <span name="Qty" id="Qty1" value="100">100</span> Cases Upward</td>
+            <td>Discount Rate: <span name="Disc" id="Disc1" value="0.10">10%</span></td>
+        </tr>
+        <tr>
+            <td>From <span name="Qty" id="Qty2" value="250">250</span> Cases Upward</td>
+            <td>Discount Rate: <span name="Disc" id="Disc2" value="0.15">15%</span></td>
+        </tr>
+        <tr>
+            <td>From <span name="Qty" id="Qty3" value="400">400</span> Cases Upward</td>
+            <td>Discount Rate: <span name="Disc" id="Disc3" value="0.18">18%</span></td>
+        </tr>
+        <tr>
+            <td>From <span name="Qty" id="Qty4" value="550">550</span> Cases Upward</td>
+            <td>Discount Rate: <span name="Disc" id="Disc4" value="0.20">20%</span></td>
+        </tr>
+        <tr>
+            <td>From <span name="Qty" id="Qty5" value="1000">1000</span> Cases Upward</td>
+            <td>Discount Rate: <span name="Disc" id="Disc5" value="0.25">25%</span></td>
+        </tr>
+    </table>
+    <br>
+    <table>
+        <tr>
+            <td class="colH" colspan="2">Customer Name: <span id="sGen"></span>&nbsp;<span id="sCustomer"></span></td>
+        </tr>
+        <tr>
+            <td class="col1">Last Name</td>
+            <td class="col2"><span id="sLastName"></span></td>
+        </tr>
+        <tr>
+            <td>First Name</td>
+            <td><span id="sFirstName">&nbsp;</span></td>
+        </tr>
+        <tr>
+            <td>Product</td>
+            <td><span id="sProduct">&nbsp;</span></td>
+        </tr>
+        <tr>
+            <td>Unit Price</td>
+            <td><span id="sUnit">&nbsp;</span></td>
+        </tr>
+        <tr>
+            <td>Qty</td>
+            <td><span id="sQty">&nbsp;</span></td>
+        </tr>
+        <tr>
+            <td>Amount</td>
+            <td><span id="sAmount">&nbsp;</span></td>
+        </tr>
+        <tr>
+            <td>Discount</td>
+            <td><span id="sDiscount">&nbsp;</span></td>
+        </tr>
+        <tr>
+            <td>Price After Discount</td>
+            <td><span id="sPriceAfterDiscount"></span></td>
+        </tr>
+    </table>
+    <script>
+        function displayGen() {
+            let gender = document.getElementById("optGen").value;
+            let result = "";
+            if (gender == 'm') {
+                document.getElementById("sGen").innerHTML = "Mr."
+                result = "Mr.";
+            }
+            else if (gender == 'f') {
+                document.getElementById("sGen").innerHTML = "Mrs."
+                result = "Mrs.";
+            }
+            else if (gender = 'x') {
+                document.getElementById("sGen").innerHTML = "Mr./Mrs."
+                result = "Mr./Mrs.";
+            }
+            let customer = document.getElementById("txtName").value;
+            document.getElementById("sCustomer").innerHTML = customer;
+            return result;
+        }
+
+        function displayProduct(x) {
+            let product = document.getElementById('optProduct').value;
+            let item = product.split('|');
+            let itemName = item[0];
+            let itemPrice = parseFloat(item[1]);
+            document.getElementById("txtUnitPrice").value = itemPrice;
+            document.getElementById('lblProductName').innerHTML = itemName;
+            if (x == 1) {
+                return itemName;
+            }
+            else if (x == 2) {
+                return itemPrice;
+            }
+        }
+
+        function Multiply() {
+            let UnitPrice = document.getElementById("txtUnitPrice").value;
+            let Quantity = document.getElementById('txtQuantity').value;
+            return Quantity * UnitPrice;
+        }
+
+        function show() {
+
+            let Quantity = parseFloat(document.getElementById('txtQuantity').value);
+            let tier1 = document.getElementById("Qty1").getAttribute('value');
+            let tier1Val = document.getElementById("Disc1").getAttribute('value');
+            let tier2 = document.getElementById("Qty2").getAttribute('value');
+            let tier2Val = document.getElementById("Disc2").getAttribute('value');
+            let tier3 = document.getElementById("Qty3").getAttribute('value');
+            let tier3Val = document.getElementById("Disc3").getAttribute('value');
+            let tier4 = document.getElementById("Qty4").getAttribute('value');
+            let tier4Val = document.getElementById("Disc4").getAttribute('value');
+            let tier5 = document.getElementById("Qty5").getAttribute('value');
+            let tier5Val = document.getElementById("Disc5").getAttribute('value');
+
+            let Name = document.getElementById("txtName").value.split(' ');
+            let lName = Name[0];
+            let fName = Name[1];
+            let result = 0;
+            document.getElementById("sLastName").innerHTML = lName;
+            document.getElementById("sFirstName").innerHTML = fName;
+            document.getElementById("sProduct").innerHTML = displayProduct(1);
+            document.getElementById("sUnit").innerHTML = '$' + displayProduct(2).toFixed(2);
+            document.getElementById("sQty").innerHTML = Quantity.toFixed(2);
+            document.getElementById("sAmount").innerHTML = '$' + Multiply().toFixed(2);
+
+            if (Quantity >= tier5) {
+                document.getElementById("sDiscount").innerHTML = tier5Val * 100 + '%';
+                result = Multiply() * (1 - tier5Val);
+                document.getElementById("sPriceAfterDiscount").innerHTML = '$' + result.toFixed(2);
+            }
+            else if (Quantity >= tier4) {
+                document.getElementById("sDiscount").innerHTML = tier4Val * 100 + '%';
+                result = Multiply() * (1 - tier4Val);
+                document.getElementById("sPriceAfterDiscount").innerHTML = '$' + result.toFixed(2);
+            }
+            else if (Quantity >= tier3) {
+                document.getElementById("sDiscount").innerHTML = tier3Val * 100 + '%';
+                result = Multiply() * (1 - tier3Val);
+                document.getElementById("sPriceAfterDiscount").innerHTML = '$' + result.toFixed(2);
+            }
+            else if (Quantity >= tier2) {
+                document.getElementById("sDiscount").innerHTML = tier2Val * 100 + '%';
+                result = Multiply() * (1 - tier2Val);
+                document.getElementById("sPriceAfterDiscount").innerHTML = '$' + result.toFixed(2);
+            }
+            else if (Quantity >= tier1) {
+                document.getElementById("sDiscount").innerHTML = tier1Val * 100 + '%';
+                result = Multiply() * (1 - tier1Val);
+                document.getElementById("sPriceAfterDiscount").innerHTML = '$' + result.toFixed(2);
+            }
+        }
+    </script>
+</body>
+
+</html>

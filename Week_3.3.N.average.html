@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <label for="txtName"> Name </label>
+    <input type="text" id="txtName" value="na manuth"> <br>
+    <label for="txtGender"> Gender </label>
+    <select id="txtGender">
+        <option value=""> Choose Gender </option>
+        <option value="m"> Male </option>
+        <option value="f"> Female </option>
+
+    </select> <br>
+    <label for="txtWord"> MS Word </label>
+    <input type="number" id="txtWord" value="90"> <br>
+
+    <label for="txtExcel"> MS Excel </label>
+    <input type="number" id="txtExcel" value="70"> <br>
+
+    <label for="txtAccess"> MS Access </label>
+    <input type="number" id="txtAccess" value="60"> <br>
+
+    <input type="button" value="show" onclick="show()">
+    <h1 id="demo"> Welcome </h1>
+    <h3> Total : <span id="total"></span></h3>
+    <h3> Average : <span id="average"></span></h3>
+    <h3> Result : <span id="result"></span></h3>
+
+
+    <script>
+        function show() {
+            let tName = document.getElementById("txtName").value;
+            let tGender = document.getElementById("txtGender").value;
+
+            let tWord = parseInt(document.getElementById("txtWord").value);
+            let tExcel = parseInt(document.getElementById("txtExcel").value);
+            let tAccess = parseInt(document.getElementById("txtAccess").value);
+
+            let tresult = document.getElementById("txtGender").value;
+            let total = tWord + tExcel + tAccess;
+            let average = total / 3;
+            let showResult;
+
+            if (tGender == "m") document.getElementById("demo").innerHTML = "Hi Mr." + tName;
+            else if (tGender == "f") document.getElementById("demo").innerHTML = "Hi Miss." + tName;
+            else document.getElementById("demo").innerHTML = "Unknow Gender";
+            if (average >= 50) showResult = "PASS";
+            else showResult = "FAIL";
+
+            document.getElementById("total").innerHTML = total;
+            document.getElementById("average").innerHTML = average.toFixed(2);
+            document.getElementById("result").innerHTML = showResult;
+
+
+        }
+    </script>
+
+
+</body>
+
+</html>

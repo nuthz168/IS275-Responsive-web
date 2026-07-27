@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/dist/css/bootstrap.min.css">
+    <script src="assets/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <table class="table table-dark">
+            <thead>
+                <tr>
+
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Gender</th>
+                </tr>
+            </thead>
+            <tbody>
+                <script>
+                    let students = [
+                        ["001", "Ban Bandith", "Male"],
+                        ["002", "Ban Bandith", "Male"],
+                        ["003", "Aun Makara", "Female"],
+                        ["004", "Eng Sothya", "Male"],
+                        ["005", "Hach Bandith", "Female"],
+                        ["006", "Pork Bandith", "Female"],
+                    ];
+                    for (let i = 0; i <= students.length; i++) {
+                        document.write("<tr>");
+                        document.write("<td> " + students[i][0] + " </td>");
+                        document.write("<td>" + students[i][1] + "</td>");
+                        document.write("<td>" + students[i][2] + "</td>");
+                        document.write("<tr>");
+
+                        //document.write("<tr><td>" + students[i][0] + "</td><td>" + students[i][1] + "</td></td>" + students[i][2] + "</td></tr");
+                        //document.write("<tr><td> " + students[i][0] + "<td><td> " + students[i][1] + "</td><td>" + students[i][2] + "</td><tr> ");
+                    }
+                </script>
+                <tr>
+                    <td>001</td>
+                    <td>Ban Bandith</td>
+                </tr>
+                <tr>
+                    <td>002</td>
+                    <td>Vong Chanda</td>
+                    <td>Femal</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <label for="txtName"> Name </label value="Doung Chakriya"> <br>
+    <input type="text" id="txtName"> <br>
+    <label for="txtAge"> Age </label>
+    <input type="text" id="txtAge" value="22"> <br>
+    <input type="button" value="show" onclick="show()">
+    <h4 id="result"> result </h4>
+    <h4> First Name: <span id="fName"></span></h4>
+    <h4> Last Name: <span id="lName"></span></h4>
+    <script>
+        function show() {
+            let tName = document.getElementById("txtName").value;
+            let tAge = document.getElementById("txtAge").value;
+
+            document.getElementById("result").innerHTML = "hi " + tName + ", you are " + tAge + ", year old.";
+            document.getElementById("fName").innerHTML = tName.substr(0, 5);
+            document.getElementById("lName").innerHTML = tName.substr(6, 8);
+
+
+        }
+    </script>
+
+
+</body>
+
+</html>

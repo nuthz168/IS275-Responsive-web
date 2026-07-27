@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        function afterDiscount(amount, discount) {
+            let afterDis = amount - (amount * discount);
+            return afterDis;
+        }
+        let amount = 1050, discount = 0.15;
+        let newPrice = afterDiscount(amount, discount);
+        document.write("<h1> Price : " + amount + " </h1>");
+        document.write("<h1> Discount : " + discount * 100 + "% </h1>");
+        document.write("<h1> Price After Discount : " + newPrice + " </h1>");
+
+
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+    </select>
+
+    <label for="txtkhmer"> Khmer </label>
+    <input type="number" id="txtkhmer" value="55"> <br>
+
+    <label for="txtmath"> Math </label>
+    <input type="number" id="txtmath" value="75"> <br>
+
+    <label for="txtscience"> Science </label>
+    <input type="number" id="txtscience" value="60"> <br>
+
+    <label for="txtcomputer"> Computer </label>
+    <input type="number" id="txtcomputer" value="100"> <br>
+
+    <input type="button" value="show" onclick="show()">
+
+    <h3> Total : <span id="total"></span></h3>
+    <h3> Average : <span id="average"></span></h3>
+    <h3> Result : <span id="result"></span></h3>
+    <h3> Grade : <span id="grade"></span></h3>
+
+
+    <script>
+        function show() {
+
+            let tkhmer = parseInt(document.getElementById("txtkhmer").value);
+            let tmath = parseInt(document.getElementById("txtmath").value);
+            let tscience = parseInt(document.getElementById("txtscience").value);
+            let tcomputer = parseInt(document.getElementById("txtcomputer").value);
+
+            let total = tkhmer + tmath + tscience + tcomputer;
+            let average = total / 4;
+            let showResult, showGrade;
+
+            if (average > 100 || average < 0) showResult = "Unknow Result";
+
+            else if (average >= 50) showResult = "PASS";
+            else showResult = "FAIL";
+
+            if (average > 100 || average < 0) showGrade = "Uknown Grade";
+            else if (average >= 90) showGrade = "A";
+            else if (average >= 80) showGrade = "B";
+            else if (average >= 70) showGrade = "C";
+            else if (average >= 60) showGrade = "D";
+            else if (average >= 50) showGrade = "E";
+            else showGrade = "F";
+
+            document.getElementById("total").innerHTML = total;
+            document.getElementById("average").innerHTML = average.toFixed(2);
+            document.getElementById("result").innerHTML = showResult;
+            document.getElementById("grade").innerHTML = showGrade;
+
+
+        }
+    </script>
+
+
+</body>
+
+</html>

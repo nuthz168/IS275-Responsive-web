@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table,
+        th,
+        td {
+            border: 1px solid green;
+
+        }
+
+        table {
+            border-collapse: collapse;
+        }
+
+        th {
+            background: red;
+            color: white;
+        }
+    </style>
+
+</head>
+
+<body>
+    <script>
+        let students = [
+            ["001", "Ang Solika", "F"],
+            ["002", "Sok Somnang", "M"],
+            ["003", "Prom Dara", "M"],
+            ["004", "Seang Mongkol", "M"],
+            ["005", "Doung Ckakriya", "F"],
+
+        ];
+    </script>
+    <table>
+        <tr>
+            <th> ID </th>
+            <th> Name </th>
+            <th> Gender </th>
+        </tr>
+        <script>
+            let showGender;
+            for (let i = 0; i < students.length; i++) {
+                if (students[i][1] == "M") showGender = "Male";
+                else showGender = "Femal";
+                document.write("<tr><td> " + students[i][0] + " </td><td> " + students[i][1] + " </td><td> " + showGender + " </td><tr>");
+            }
+        </script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1> Value 1: <span id="V1"></span></h1>
+    <h1> Value 2: <span id="V2"></span></h1>
+    <h1> Result : <span id="result"></span></h1>
+    <h1> Result : <span id="result1"></span></h1>
+    <h1> Result : <span id="result2"></span></h1>
+
+    <script>
+        let val1 = 50, val2 = 20, result2, rSub, rMul, rDiv;
+        result = val1 + val2;
+        rSub = val1 - val2;
+        rMul = val1 * val2;
+        rDiv = val1 / val2;
+        document.getElementById("V1").innerHTML = val1;
+        document.getElementById("V2").innerHTML = val2;
+        // ka tver beb ti 1
+        document.getElementById("result").innerHTML = val1 + "+" + val2 + "=" + result;
+        document.getElementById("result1").innerHTML = val1 + "x" + val2 + "=" + rMul;
+        document.getElementById("result2").innerHTML = val1 + "/" + val2 + "=" + rDiv;
+
+        // ka tver beb ti 2
+        document.write("<h1> Result: " + val1 + "-" + val2 + "=" + rSub + " </h1>");
+
+
+
+
+    </script>
+</body>
+
+</html>

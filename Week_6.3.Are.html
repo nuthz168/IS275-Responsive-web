@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h3 {
+            padding: 0;
+            margin: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <script>
+        let cars = ["Avatar", "BMW", "Lexus", "Toyota", "Tesla,"];
+        //cars[1] = "HAHA"; 
+        TotalCar = cars.length;
+        document.write(cars[1]);
+        document.write("<h3> " + cars[2] + " </h3> ");
+
+        for (i = 0; i < TotalCar; i++) {
+            b = i + 1;
+            document.write("<h3> " + b + ". " + cars[i] + " </h3>");
+        }
+
+    </script>
+</body>
+
+</html>
