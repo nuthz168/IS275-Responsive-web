@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/dist/css/bootstrap.min.css">
+    <script src="assets/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="assets/bootstrap-icons/font/bootstrap-icons.css">
+    <style>
+        .test {
+            display: inline-block;
+            width: 100px;
+            height: 100px;
+            margin: 5px;
+            background: #f9f9f9;
+        }
+
+        .test1 {
+            display: inline-block;
+            width: 100px;
+            height: 100px;
+            margin: 5px;
+            background: #2c0808;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="test border"></div>
+        <div class="test border border-0"></div>
+        <div class="test border border-top-0"></div>
+        <div class="test border border-bottom-0"></div>
+        <div class="test border border-start-0"></div>
+        <div class="test border border-end-0"></div>
+    </div>
+    <!-- រូបមន្តងាយចាំ៖
+border = ដាក់
+border-0 = លុប
+top / bottom / start / end = ជ្រុងដែលចង់កំណត់។ -->
+    <div class="container">
+        <div class="test border"></div>
+        <!-- border = ដាក់ Border គ្រប់ជ្រុង -->
+        <div class="test border border"></div>
+        <div class="test border border-top"></div>
+        <div class="test border border-bottom"></div>
+        <div class="test border border-start"></div>
+        <div class="test border border-end"></div>
+    </div>
+    <!-- border-top → ដាក់ខាងលើ ✅
+    border-top-0 → លុបខាងលើ ❌ -->
+
+    <div class="container">
+        <div class="test border border-1"></div>
+        <div class="test border border-2"></div>
+        <div class="test border border-3"></div>
+        <div class="test border border-4"></div>
+        <div class="test border border-5"></div>
+        <!-- ស្តើង border-5 → ក្រាស់បំផុត -->
+    </div>
+
+    <div class="container"> <!-- dak color -->
+        <div class="test border border-3 border-primary"></div>
+        <div class="test border border-3 border-secondary"></div>
+        <div class="test border border-3 border-success"></div>
+        <div class="test border border-3 border-light"></div>
+        <div class="test border border-3 border-danger"></div>
+        <div class="test border border-3 border-warning"></div>
+        <div class="test border border-3 border-info"></div>
+        <div class="test border border-3 border-darnk"></div>
+        <div class="test border border-3 border-white"></div>
+    </div>
+
+    <div class="container">
+        <div class="test1 rounded"></div> <!-- rounded = ធ្វើជ្រុង ទាំង 4 ឱ្យមូល -->
+        <div class="test1 rounded-end "></div> <!--ធ្វើជ្រុង ខាងស្តាំ ឱ្យមូល -->
+        <div class="test1 rounded-top"></div> <!--ធ្វើជ្រុង ខាងលើ ឱ្យមូល -->
+        <div class="test1 rounded-bottom"></div> <!--ធ្វើជ្រុង ខាងក្រោម ឱ្យមូល -->
+        <div class="test1 rounded-start"></div> <!--ធ្វើជ្រុង ខាងឆ្វេង ឱ្យមូល -->
+        <div class="test1 rounded-circle"></div> <!-- ធ្វើឱ្យ Element មានរាង រង្វង់ ⭕ -->
+        <div class="test1 rounded-pill" style="width: 200px;"></div> <!-- ធ្វើឱ្យជ្រុង មូលខ្លាំង ដូចគ្រាប់ថ្នាំ 💊 -->
+    </div>
+
+    <div class="container">
+        <div class="test1 rounded-0"></div>
+        <div class="test1 rounded-1"></div>
+        <div class="test1 rounded-2"></div>
+        <div class="test1 rounded-3"></div>
+        <div class="test1 rounded-4"></div>
+        <div class="test1 rounded-5"></div>
+    </div>
+    <!-- គឺសម្រាប់ ជ្រុងមូល មិនមែនសម្រាប់កម្រាស់ Border ទេ។ -->
+</body>
+
+</html>

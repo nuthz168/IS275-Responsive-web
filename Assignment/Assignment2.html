@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment</title>
+    <link rel="stylesheet" href="assets/dist/css/bootstrap.min.css">
+    <script src="assets/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="assets/bootstrap-icons/font/bootstrap-icons.css">
+    <style>
+        body {
+            background: #343a40;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        /* NAVBAR */
+
+        /* MUSIC CARD */
+        .music-card {
+
+            background: #424950;
+            border: none;
+            color: white;
+            transition: 0.3s;
+        }
+
+        /* fav */
+        .play-btn {
+            border: none;
+            background: #20c997;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+        }
+
+        /* play */
+        .music-player {
+            position: fixed;
+            bottom: 0;
+            left: 230px;
+            right: 0;
+            height: 85px;
+            background: #1e2225;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 10px 25px;
+
+        }
+
+        /* play3.39 */
+        .music-player img {
+            width: 60px;
+            height: 60px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        /* pic3.39 */
+        .music-player button {
+            border: none;
+            background: transparent;
+            color: white;
+            font-size: 25px;
+        }
+
+        /* skip */
+        .music-card img {
+
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* img smer */
+
+        .music-card:hover {
+            transform: translateY(-3px);
+        }
+
+        /* .music-card img {
+            width: 100%;
+            height: 200;
+            display: block;
+            object-fit: cover;
+        } */
+
+
+        /* SONG LIST history Songs */
+        /* .song-row {
+            display: grid;
+            grid-template-columns: 50px 1fr 1fr 80px;
+            align-items: center;
+            padding: 20px;
+            border-bottom: 1px solid #555;
+        } */
+
+
+
+
+
+
+        /* MUSIC PLAYER  */
+
+
+
+
+
+        .player-info {
+            width: 200px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .player-info small {
+            color: #aaa;
+        }
+
+
+
+        /* .music-player button:hover {
+            color: #20c997;
+        } */
+
+        /* #progress {
+            flex: 0.5;
+        } */
+    </style>
+</head>
+
+<body class="bg-dark">
+    <nav class="navbar navbar-dark bg-info shadow">
+        <div class="container-fluid">
+            <a href="#" class="navbar-brand fw-bold">
+                <i class="bi bi-music-note-beamed text-warning me-2"></i>
+                MelodyMuse
+            </a>
+            <div class="input-group" style="max-width: 350px;">
+                <span class="input-group-text bg-dark border-secondary text-secondary">
+                    <i class="bi bi-search"></i>
+                </span>
+                <input type="text" class="form-control " placeholder="Search Here">
+                <button type="button" class="btn btn-warning">Search</button>
+            </div>
+            <div class="dropdown">
+                <button type="button" class="btn btn-outline-light me-2"><i class="bi bi-bell"></i>
+                </button>
+                <button type="button" class="btn btn-light dropdown-toggle" data-bs-toggle="dropdown">
+                    Manuth
+                </button>
+                <ul class="dropdown-menu dropdown-menu-end">
+                    <li><a href="#" class="dropdown-item"><i class="bi bi-person me-2"></i>Profile</a></li>
+                    <li><a href="#" class="dropdown-item"><i class="bi bi-gear me"></i>Setting</a></li>
+                    <li>
+                        <hr class="dropdown-divider">
+                    </li>
+                    <li><a href="#" class="dropdown-item text-danger"><i
+                                class="bi bi-box-arrow-right me-2"></i>Logout</a></li>
+                </ul>
+
+            </div>
+        </div>
+
+    </nav> <!-- Student Portal -->
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-lg-2 bg-dark min-vh-100 p-3">
+                <div class="list-group list-group-flush">
+                    <a href="#" class="list-group-item list-group-item-action bg-primary text-white border-0"><i
+                            class="bi bi-speedometer2 me-2"></i>Dashboard</a>
+                    <a href="#" class="list-group-item list-group-item-action bg-dark text-white border-0"><i
+                            class="bi bi-compass me-2"></i>Discover</a>
+                    <a href="#" class="list-group-item list-group-item-action bg-dark text-white border-0"><i
+                            class="bi bi-broadcast me-2"></i>Radio</a>
+                    <a href="#" class="list-group-item list-group-item-action bg-dark text-white border-0"><i
+                            class="bi bi-disc me-2"></i>Albums</a>
+                    <a href="#" class="list-group-item list-group-item-action bg-dark text-white border-0"><i
+                            class="bi bi-mic me-2"></i>Podcast</a>
+                    <small class="text-secondary ms-2">
+                        LIBRARY
+                    </small>
+                    <a href="#" class="list-group-item list-group-item-action bg-dark text-white border-0"><i
+                            class="bi bi-clock-history me-2"></i>Recently Added</a>
+                    <a href="#" class="list-group-item list-group-item-action bg-dark    text-white border-0"><i
+                            class="bi bi-heart me-2"></i>Favorite Songs</a>
+                    <a href="#" class="list-group-item list-group-item-action bg-dark    text-white border-0"><i
+                            class="bi bi-folder me-2"></i>Local Files</a>
+                    <small class="text-secondary ms-2 ">
+                        LIBRARY
+                    </small>
+                    <i class="bi bi-plus-lg text-secondary "></i>
+                    <a href="#" class="list-group-item list-group-item-action bg-dark text-white border-0"><i
+                            class="bi bi-music-note-list me-2"></i>Best of Ed Sheeran </a>
+                    <a href="#" class="list-group-item list-group-item-action bg-dark text-white border-0"><i
+                            class="bi bi-music-note-list me-2"></i> Best of Taylor Swift</a>
+                    <a href="#" class="list-group-item list-group-item-action bg-dark text-white border-0"><i
+                            class="bi bi-music-note-list me-2"></i> Kelly Clarkson </a>
+                </div>
+            </div> <!-- 2 -->
+
+            <div class="col-lg-10 p-3">
+                <div class="d-flex justify-content-between align-items-center ">
+                    <div>
+                        <h2 class="fw-bold text-success">Good Morning, Manuth</h2>
+                        <p class="text-muted">Here's what's happening with your studies.</p>
+                    </div>
+                    <button class="btn btn-warning fw-bold ">
+                        <i class="bi bi-plus-lg "></i> Add Save Song
+                    </button>
+                </div> <!-- col-lg-10 -->
+
+                <section class="mt-5">
+                    <h3>Recently Played</h3>
+                    <div class="row g-4">
+                        <div class="col-md-3 song-card" data-name="Perfect">
+                            <div class="card music-card">
+                                <img src="assets/slide/1.png">
+                                <div class="card-body">
+                                    <h5>Fovorite Ex</h5>
+                                    <p> Sinota Roath</p>
+                                    <button onclick="playSong(0)" class="play-btn">
+                                        <i class="bi bi-play-fill"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div> <!-- 2 song -->
+                        <div class="col-md-3 song-card" data-name="Perfect">
+                            <div class="card music-card">
+                                <img src="assets/slide/2.png">
+                                <div class="card-body">
+                                    <h5>ANGEL</h5>
+                                    <p> GMENGZ</p>
+                                    <button onclick="playSong(0)" class="play-btn">
+                                        <i class="bi bi-play-fill"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div> <!-- 3 song -->
+                        <div class="col-md-3 song-card" data-name="Perfect">
+                            <div class="card music-card">
+                                <img src="assets/slide/3.png">
+                                <div class="card-body">
+                                    <h5>Mitake</h5>
+                                    <p>M-fatt</p>
+                                    <button onclick="playSong(0)" class="play-btn">
+                                        <i class="bi bi-play-fill"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div> <!-- 4 song -->
+                        <div class="col-md-3 song-card" data-name="Perfect">
+                            <div class="card music-card">
+                                <img src="assets/slide/4.png">
+                                <div class="card-body">
+                                    <h5>មួយជំុភ្នុំពេញ</h5>
+                                    <p>Suly Peng</p>
+                                    <button onclick="playSong(0)" class="play-btn">
+                                        <i class="bi bi-play-fill"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div> <!-- 5 song -->
+                        <div class="col-md-3 song-card" data-name="Perfect">
+                            <div class="card music-card">
+                                <img src="assets/slide/5.png">
+                                <div class="card-body">
+                                    <h5>គាំង</h5>
+                                    <p>NikIT, khouck</p>
+                                    <button onclick="playSong(0)" class="play-btn">
+                                        <i class="bi bi-play-fill"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div> <!-- 6 song -->
+                        <div class="col-md-3 song-card" data-name="Perfect">
+                            <div class="card music-card">
+                                <img src="assets/slide/6.png">
+                                <div class="card-body">
+                                    <h5>Nicole Kidman</h5>
+                                    <p>ADELA</p>
+                                    <button onclick="playSong(0)" class="play-btn">
+                                        <i class="bi bi-play-fill"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div> <!-- 7 song -->
+                        <div class="col-md-3 song-card" data-name="Perfect">
+                            <div class="card music-card">
+                                <img src="assets/slide/7.png">
+                                <div class="card-body">
+                                    <h5>DKUNK V2</h5>
+                                    <p>YENGKY</p>
+                                    <button onclick="playSong(0)" class="play-btn">
+                                        <i class="bi bi-play-fill"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div> <!-- 8 song -->
+                        <div class="col-md-3 song-card" data-name="Perfect">
+                            <div class="card music-card">
+                                <img src="assets/slide/8.png">
+                                <div class="card-body">
+                                    <h5>Wyw my sweetie </h5>
+                                    <p>nissi, 25Hzz</p>
+                                    <button onclick="playSong(0)" class="play-btn">
+                                        <i class="bi bi-play-fill"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <section class="mt-5">
+                            <h3>Popular albums and single</h3>
+                            <div class="row g-3">
+                                <div class="col-md-3 song-card" data-name="Perfect">
+                                    <div class="card music-card">
+                                        <img src="assets/slide/3.png">
+                                        <div class="card-body">
+                                            <h5>Sweet & Posison </h5>
+                                            <p>M-Fatt</p>
+                                            <button onclick="playSong(0)" class="play-btn">
+                                                <i class="bi bi-play-fill"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-3 song-card" data-name="Perfect">
+                                    <div class="card music-card">
+                                        <img src="assets/slide/a1.png">
+                                        <div class="card-body">
+                                            <h5>Ruby </h5>
+                                            <p>JENNIE</p>
+                                            <button onclick="playSong(0)" class="play-btn">
+                                                <i class="bi bi-play-fill"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-3 song-card" data-name="Perfect">
+                                    <div class="card music-card">
+                                        <img src="assets/slide/a2.png">
+                                        <div class="card-body">
+                                            <h5>HITME HARD </h5>
+                                            <p> Billie Eilish</p>
+                                            <button onclick="playSong(0)" class="play-btn">
+                                                <i class="bi bi-play-fill"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-3 song-card" data-name="Perfect">
+                                    <div class="card music-card">
+                                        <img src="assets/slide/a3.png">
+                                        <div class="card-body">
+                                            <h5>Cigattes After Sex</h5>
+                                            <p> Cigattes After Sex</p>
+                                            <button onclick="playSong(0)" class="play-btn">
+                                                <i class="bi bi-play-fill"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <section class="mt-5">
+                            <h3>Popular radio</h3>
+                            <div class="row g-3">
+                                <div class="col-md-3 song-card" data-name="Perfect">
+                                    <div class="card music-card">
+                                        <img src="assets/slide/s1.png">
+                                        <div class="card-body">
+                                            <p>With Norith, GMENGZ, Vanthan and more</p>
+                                            <button onclick="playSong(0)" class="play-btn">
+                                                <i class="bi bi-play-fill"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-3 song-card" data-name="Perfect">
+                                    <div class="card music-card">
+                                        <img src="assets/slide/s2.png">
+                                        <div class="card-body">
+                                            <!-- <h5>Ruby </h5> -->
+                                            <p>With Suly Pheng, Heng Pitou, Noly records and...</p>
+                                            <button onclick="playSong(0)" class="play-btn">
+                                                <i class="bi bi-play-fill"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-3 song-card" data-name="Perfect">
+                                    <div class="card music-card">
+                                        <img src="assets/slide/s3.png">
+                                        <div class="card-body">
+                                            <!-- <h5>HITME HARD AND SOFT</h5> -->
+                                            <p> With Mith Soybad, Noly Records, tene Khimphu... </p>
+                                            <button onclick="playSong(0)" class="play-btn">
+                                                <i class="bi bi-play-fill"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-3 song-card" data-name="Perfect">
+                                    <div class="card music-card">
+                                        <img src="assets/slide/s4.png">
+                                        <div class="card-body">
+                                            <!-- <h5>Cigattes After Sex</h5> -->
+                                            <p>With Ros Srerey Sothea, Pen Ren, Im song Soeu...</p>
+                                            <button onclick="playSong(0)" class="play-btn">
+                                                <i class="bi bi-play-fill"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <section class="mt-5">
+                            <h3>History Songs</h3>
+                            <table class="table table-hover">
+                                <div class="bg-dark p-3 d-flex mb-2 justify-content-between">
+                                    <div class=" p-2 ">Title</div>
+                                    <div class=" p-2">Albums</div>
+                                    <div class=" p-2">Time</div>
+                                </div>
+                            </table>
+                            <div id=" songList">
+                                <div class="song-row">
+                                    <button onclick="playSong(0)">
+                                        ▶
+                                    </button>
+                                    <span>Perfect</span>
+                                    <small>The Script</small>
+                                    <span>4:23</span>
+                                </div>
+                                <div class="song-row">
+                                    <button onclick="playSong(1)">
+                                        ▶
+                                    </button>
+                                    <span>Sailor Song</span>
+                                    <small>Sailor Song</small>
+                                    <span>3:53</span>
+                                </div>
+                                <div class="song-row">
+                                    <button onclick="playSong(2)">
+                                        ▶
+                                    </button>
+                                    <span>Yellow</span>
+                                    <small>Parachutes</small>
+                                    <span>3:55</span>
+                                </div>
+                                <div class="song-row">
+                                    <button onclick="playSong(2)">
+                                        ▶
+                                    </button>
+                                    <span>Bye-slowed</span>
+                                    <small>bye</small>
+                                    <span>3:55</span>
+                                </div>
+                                <div class="song-row">
+                                    <button onclick="playSong(2)">
+                                        ▶
+                                    </button>
+                                    <span>Do You Mind</span>
+                                    <small>Do You Mind</small>
+                                    <span>3:55</span>
+                                </div>
+                                <div class="song-row">
+                                    <button onclick="playSong(3)">
+                                        ▶
+                                    </button>
+                                    <span>Because of You</span>
+                                    <small>Kelly Clarkson</small>
+                                    <span>3:39</span>
+                                </div>
+                            </div>
+                        </section>
+                        <div class="music-player">
+                            <img id="playerImage" src="assets/slide/1.png">
+                            <div class="player-info">
+                                <strong id="playerTitle">
+                                    Fovorite
+                                </strong>
+                                <small id="playerArtist">
+                                    Sinota Routh
+                                </small>
+                                <!-- <span>3:39</span> -->
+                            </div>
+                            <button onclick="previousSong()">
+                                <i class="bi bi-skip-start-fill"></i>
+                            </button>
+                            <button onclick="togglePlay()" id="playButton">
+                                <i class="bi bi-play-fill"></i>
+                            </button>
+                            <button onclick="nextSong()">
+                                <i class="bi bi-skip-end-fill"></i>
+                            </button>
+                            <span>3:39</span>
+                            <input type="range" id="progress" value="0" min="0" max="100">
+                        </div>
+                    </div>
+                </section>
+            </div> <!-- row -->
+        </div>
+    </div>
+
+</body>
+
+</html>

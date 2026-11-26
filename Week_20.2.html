@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/dist/css/bootstrap.min.css">
+    <script src="assets/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="assets/bootstrap-icons/font/bootstrap-icons.css">
+    <style>
+        body {
+            background-color: #ffffff;
+            color: #1a1a1a;
+        }
+
+        /* Category Card Styling */
+        .category-card {
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 2rem;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .category-card:hover {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Icon Colors */
+        .icon-blue {
+            color: #0d6efd;
+        }
+
+        .icon-green {
+            color: #198754;
+        }
+
+        .icon-red {
+            color: #dc3545;
+        }
+
+        /* Outline Buttons */
+        .btn-outline-blue {
+            color: #0d6efd;
+            border-color: #0d6efd;
+        }
+
+        .btn-outline-blue:hover {
+            background-color: #0d6efd;
+            color: #fff;
+        }
+
+        .btn-outline-green {
+            color: #198754;
+            border-color: #198754;
+        }
+
+        .btn-outline-green:hover {
+            background-color: #198754;
+            color: #fff;
+        }
+
+        .btn-outline-red {
+            color: #dc3545;
+            border-color: #dc3545;
+        }
+
+        .btn-outline-red:hover {
+            background-color: #dc3545;
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container my-5">
+        <button type="button" class="btn btn-success" data-bs-toggle="offcanvas" data-bs-target="#demo">Open Off
+            canvas</button>
+    </div>
+    <div class="offcanvas offcanvas-start" id="demo">
+        <div class="offcanvas-header bg-dark text-light">
+            <h2 class="offcanvas-title">Heading</h2>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+            <h3>Phone</h3>
+            <ul class="list-group">
+                <li class="list-group-item list-group-item-action">iPhone</li>
+                <li class="list-group-item list-group-item-action">Samsung</li>
+                <li class="list-group-item list-group-item-action">Huawie</li>
+                <li class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">Oppo</li>
+                <i class="bi bi-box-seam-fill text-warning fs-5"></i>
+                <span class="fw-semibold text-secondary">My Orders</span>
+            </ul>
+        </div>
+    </div>
+</body>
+
+</html>

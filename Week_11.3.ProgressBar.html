@@ -1,0 +1,89 @@
+<body>
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Progress Bar</title>
+        <link rel="stylesheet" href="assets/dist/css/bootstrap.min.css">
+        <script src="assets/dist/js/bootstrap.bundle.min.js"></script>
+    </head>
+
+    <body>
+
+        <div class="container">
+
+            <div class="progress mt-2" style="height:30px;">
+                <div class="progress-bar bg-success progress-bar-striped progress-bar-animated" style="width:0%;"
+                    id="myProgress">0%</div>
+            </div>
+
+            <button type="button" class="btn btn-success mt-2" onclick="startLoading()">
+                Start Loading
+            </button>
+
+            <button type="button" class="btn btn-warning mt-2" onclick="reverseLoading()">
+                Reverse Loading
+            </button>
+
+        </div>
+
+        <script>
+            function startLoading() {
+
+                let progress = document.getElementById("myProgress");
+
+                progress.classList.remove("bg-warning");
+                progress.classList.add("bg-success");
+
+                let width = 0;
+
+                progress.style.width = "0%";
+                progress.innerHTML = "0%";
+
+                let interval = setInterval(function () {
+
+                    if (width >= 100) {
+                        clearInterval(interval);
+                    } else {
+                        width++;
+                        progress.style.width = width + "%";
+                        progress.innerHTML = width + "%";
+                    }
+
+                }, 50);
+            }
+
+            function reverseLoading() {
+
+                let progress = document.getElementById("myProgress");
+
+                progress.classList.remove("bg-success");
+                progress.classList.add("bg-warning");
+
+                let width = 100;
+
+                progress.style.width = "100%";
+                progress.innerHTML = "100%";
+
+                let interval = setInterval(function () {
+
+                    if (width <= 0) {
+                        clearInterval(interval);
+                    } else {
+                        width--;
+                        progress.style.width = width + "%";
+                        progress.innerHTML = width + "%";
+                    }
+
+                }, 50);
+            }
+        </script>
+
+    </body>
+
+    </html>
+</body>
+
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/dist/css/bootstrap.min.css">
+    <script src="assets/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="assets/bootstrap-icons/font/bootstrap-icons.css">
+</head>
+
+<body class="bg-success">
+    <div class="container py-4">
+        <div class="text-center text-white">
+            <i class="bi-mortarboard-fill text-warning display-4"></i>
+            <h1 class="fw-bold">Student Profile</h1>
+            <p>Create and manage your student information</p>
+        </div>
+        <div class="card border-0 shadow-lg">
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-lg-4">
+                        <div class="card bg-light border-0 p-3">
+                            <div class="card-body">
+                                <div class="md3">
+                                    <span
+                                        class="bg-success text-white rouded-circle d-inline-flex align-item-center justify-content-center p-3">
+                                        <i class="bi bi-person-fill display-4"></i>
+                                    </span>
+                                </div>
+                                <h3 class="fw-bold text-success">Student Profile</h3>
+                                <p class="text-muted">
+                                    Upload your photo and comlete your sutdent information.
+                                </p>
+                                <label class="form-label fw-semibold">Profile Photo</label>
+                                <input type="file" class="form-control">
+                                <label class="form-label fw-semibold">Student ID</label>
+                                <input type="text" class="form-control text-center" placeholder="ST20260001">
+                            </div> <!-- end card-body -->
+                        </div> <!-- end card -->
+                    </div> <!-- end col-lg-4 -->
+                    <div class="col-lg-8">
+                        <h4 class="text-success fw-bold">
+                            <i class="bi bi-person-lines-fill me-2"></i> Persolan Information
+                        </h4>
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <label class="fName" class="form-label">First Name</label>
+                                <input type="text" id="fName" class="form-control" placeholder="Enter First name">
+                            </div>
+                            <div class="col-lg-6">
+                                <label class="lName" class="form-label">Last Name</label>
+                                <input type="text" id="lName" class="form-control" placeholder="Enter last name">
+                            </div>
+                            <div class="col-lg-6">
+                                <label for="gender" class="form-label">Gender</label>
+                                <select id="gender" class="form-select">
+                                    <option value="">Select Gender</option>
+                                    <option value="">Male</option>
+                                    <option value="">Female</option>
+                                    <option value="">Other</option>
+                                </select>
+                            </div>
+                            <div class="col-lg-6">
+                                <label for="dob" class="form-label">Date of Birth</label>
+                                <input type="date" id="dob" class="form-control">
+                            </div>
+                            <div class="col-lg-6">
+                                <label for="email" class="form-label">Email</label>
+                                <div class="input-group">
+                                    <span class="input-group-text text-white bg-success">
+                                        <i class="bi bi-envelope"></i>
+                                    </span>
+                                    <input type="email" id="email" class="form-control" placeholder="student@email.com">
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <label for="phone" class="form-label">Phone</label>
+                                <div class="input-group">
+                                    <span class="input-group-text text-white bg-success">
+                                        <i class="bi bi-telephone"></i>
+                                    </span>
+                                    <input type="phone" id="phone" class="form-control" placeholder="010600087">
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <label for="Department" class="form-label">Department</label>
+                                <select id="Department" class="form-select">
+                                    <option value="">Select Department</option>
+                                    <option value="">Markating</option>
+                                    <option value="">ID</option>
+                                    <option value="">Other</option>
+                                </select>
+                            </div>
+                            <div class="col-lg-6">
+                                <label for="Year" class="form-label">Year</label>
+                                <select id="Year" class="form-select">
+                                    <option value="">Select Year</option>
+                                    <option value="">2026</option>
+                                    <option value="">2025</option>
+                                    <option value="">2024</option>
+                                </select>
+                            </div>
+                            <div class="col-lg-12">
+                                <label for="address" class="form-label">Address</label>
+                                <textarea id="address" class="form-control" rows="4"></textarea>
+                            </div>
+                            <div class="col-lg-12">
+                                <label class="form-label fw-semibold">Skill</label>
+                                <div class="d-flex">
+                                    <div class="form-check me-4">
+                                        <input type="checkbox" class="form-check-input">
+                                        <label class="form-check-label">HTML</label>
+                                    </div>
+                                    <div class="form-check me-4">
+                                        <input type="checkbox" class="form-check-input">
+                                        <label class="form-check-label">CSS</label>
+                                    </div>
+                                    <div class="form-check me-4">
+                                        <input type="checkbox" class="form-check-input">
+                                        <label class="form-check-label">JavaScript</label>
+                                    </div>
+                                </div>`
+                            </div>
+                            <div class="col-lg-12 me-2 text-end">
+                                <button type="button" class="btn btn-secondary">
+                                    <i class="bi bi-arrow-couterclockwise me-2"></i> Reset
+                                </button>
+                                <button type="button" class="btn btn-warning">
+                                    <i class="bi bi-check-circle me-2"></i> Save
+                                </button>
+                            </div>
+                        </div> <!-- col-lg-8 -->
+                    </div> <!-- end roe -->
+                </div> <!-- end card body -->
+            </div>
+        </div>
+</body>
+
+</html>

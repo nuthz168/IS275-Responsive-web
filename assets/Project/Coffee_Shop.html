@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Coffee Shop</title>
+    <link rel="stylesheet" href="assets/dist/css/bootstrap.min.css">
+    <script src="assets/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        /* Hero */
+        .hero {
+            background-image: url("/Project/APhoto.jpg");
+            background-size: cover;
+            background-position: center;
+            min-height: 500px;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+
+        .hero-overlay {
+            background: rgba(0, 0, 0, 0.55);
+            width: 100%;
+            min-height: 500px;
+            display: flex;
+            align-items: center;
+        }
+
+        /* Menu Card */
+        .card {
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card-img-top {
+            height: 220px;
+            object-fit: cover;
+        }
+
+        @media (max-width: 576px) {
+
+            .hero h1 {
+                font-size: 35px;
+            }
+
+            .hero {
+                min-height: 400px;
+            }
+
+            .hero-overlay {
+                min-height: 400px;
+            }
+
+            .card-img-top {
+                height: 200px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-info navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">☕️ My Coffee</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#Contact">Contact</a>
+                    </li>
+                </ul>
+            </div> <!--collapse -->
+        </div> <!--container -->
+    </nav> <!--navbar -->
+
+    <section class="hero">
+        <div class="hero-overlay">
+            <div class="container text-center">
+                <h1 class="display-3 fw-bold"> The Best Coffee in Town ☕️ </h1>
+                <p class="lead">
+                    Fresh Coffee • Good Mood • Good Life
+                </p>
+                <button class="btn btn-dark btn-lg">
+                    View Menu
+                </button>
+            </div>
+        </div>
+    </section> <!--hero -->
+
+    <section class="py-5" id="menu">
+        <div class="container">
+            <h2 class="text-center mb-4">
+                Our Menu
+            </h2>
+            <div class="row g-4">
+                <!-- Coffee 1 -->
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a" class="card-img-top"
+                            alt="Espresso">
+                        <div class="card-body text-center">
+                            <h3 class="card-title">☕️ Espresso</h3>
+                            <p class="card-text">
+                                Strong and delicious coffee.
+                            </p>
+                            <h4>$2.00</h4>
+                            <a href="https://t.me/+85510610087" target="_blank" class="btn btn-dark"> 📞Order</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Coffee 2 -->
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772" class="card-img-top"
+                            alt="Latte">
+                        <div class="card-body text-center">
+                            <h3 class="card-title">🥛 Latte</h3>
+                            <p class="card-text">
+                                Smooth coffee with fresh milk.
+                            </p>
+                            <h4>$3.00</h4>
+                            <a href="https://t.me/+85510610087" target="_blank" class="btn btn-dark"> 📞Order</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Coffee 3 -->
+                <div class="col-md-4">
+                    <div class="card h-100">
+
+                        <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c" class="card-img-top"
+                            alt="Iced Coffee">
+                        <div class="card-body text-center">
+                            <h3 class="card-title">🧋 Iced Coffee</h3>
+                            <p class="card-text">
+                                Cold and refreshing coffee.
+                            </p>
+                            <h4>$2.50</h4>
+                            <a href="https://t.me/+85510610087" target="_blank" class="btn btn-dark"> 📞Order</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section> <!-- Menu -->
+
+
+    <footer class="bg-dark text-white text-center py-4">
+        <p class="mb-0">
+            © 2026 My Coffee Shop
+        </p>
+    </footer> <!-- Footer -->
+
+    <section class="py-5 bg-light" id="contact">
+        <div class="container">
+
+            <h2 class="text-center mb-4">
+                Contact Us
+            </h2>
+
+            <div class="row g-4">
+
+                <!-- Location -->
+                <div class="col-md-4 text-center">
+                    <h4>📍 Location</h4>
+                    <p>Phnom Penh, Cambodia</p>
+                </div>
+
+                <!-- Phone -->
+                <div class="col-md-4 text-center">
+                    <h4>📞 Phone</h4>
+                    <p>010 610 087</p>
+                </div>
+
+                <!-- Opening -->
+                <div class="col-md-4 text-center">
+                    <h4>🕐 Opening</h4>
+                    <p>7:00 AM - 9:00 PM</p>
+                </div>
+
+            </div>
+
+            <div class="text-center mt-4">
+                <a href="https://maps.google.com" target="_blank" class="btn btn-dark">
+                    📍 View Location
+                </a>
+            </div>
+
+        </div>
+    </section> <!-- Contact -->
+
+
+</body>
+
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore</title>
+    <link rel="stylesheet" href="assets/dist/css/bootstrap.min.css">
+    <script src="assets/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="assets/bootstrap-icons/font/bootstrap-icons.css">
+    <style>
+        body {
+            background-color: #ffffff;
+            color: #1a1a1a;
+        }
+
+        .category-card {
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 2rem;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .category-card:hover {
+            box-shadow: 0 4px 12px rgba(123, 7, 7, 0.05);
+        }
+
+        .icon-blue {
+            color: #0d6efd;
+        }
+
+        .icon-green {
+            color: #198754;
+        }
+
+        .icon-red {
+            color: #dc3545;
+        }
+
+        .btn-outline-blue {
+            color: #0d6efd;
+            border-color: #0d6efd;
+        }
+
+        .btn-outline-blue:hover {
+            background-color: #1e4073;
+            color: #fff;
+        }
+
+        .btn-outline-green {
+            color: #198754;
+            border-color: #198754;
+        }
+
+        .btn-outline-green:hover {
+            background-color: #198754;
+            color: #fff;
+        }
+
+        .btn-outline-red {
+            color: #dc3545;
+            border-color: #5135dc;
+        }
+
+        .btn-outline-red:hover {
+            background-color: #dc3545;
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="navbar navbar-dark bg-dark px-3 py-2">
+        <div class="container-fluid d-flex align-items-center justify-content-between">
+
+            <div>
+                <button type="button" class="btn btn-light btn-sm fw-semibold d-flex align-items-center gap-1"
+                    data-bs-toggle="offcanvas" data-bs-target="#demo">
+                    <i class="bi bi-card-text"></i> Menu </button>
+            </div>
+
+            <div class="navbar-brand m-0 fw-bold fs-4 text-white">
+                <span class="text-warning">⚡</span> TechStore
+            </div>
+
+            <button class="btn btn-warning btn-sm fw-bold position-relative d-flex align-items-center gap-1">
+                <i class="bi bi-cart3"></i>
+                <span class="badge rounded-pill bg-danger">3</span>
+            </button>
+        </div>
+    </header>
+
+    <div class="offcanvas offcanvas-start" id="demo">
+        <div class="offcanvas-header bg-dark text-light">
+            <div>
+                <h5 class="offcanvas-title mb-0">John Smith</h5>
+                <small class="text-secondary fw-semibold">Premium Member</small>
+                <small class="text-muted">Premium Member</small>
+            </div>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <ul class="list-group rounded-3">
+            <li class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                <i class="bi bi-house-door-fill text-primary fs-5"></i>
+                <span class="fw-semibold text-secondary">Home</span>
+            </li>
+            <li class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                <i class="bi bi-shop text-success fs-5"></i>
+                <span class="fw-semibold text-secondary">Product</span>
+            </li>
+            <li class="list-group-item list-group-item-action d-flex align-items-center justify-content-between py-3">
+                <div class="d-flex align-items-center gap-3">
+                    <i class="bi bi-bag-heart-fill text-danger fs-5"></i>
+                    <span class="fw-semibold text-secondary">Wishlist</span>
+                </div>
+                <span class="badge bg-danger rounded-3 px-2 py-1">5</span>
+            </li>
+            <li class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                <i class="bi bi-box-seam-fill text-warning fs-5"></i>
+                <span class="fw-semibold text-secondary">My Orders</span>
+            </li>
+        </ul>
+    </div>
+
+    <section class="hero text-center my-5 py-3">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-3">Welcome to TechStore</h1>
+            <p class="text-secondary fs-5 mb-4">Discover the latest technology.</p>
+            <button class="btn btn-primary btn-lg px-4 fs-6 fw-semibold d-inline-flex align-items-center gap-2"
+                data-bs-toggle="offcanvas" data-bs-target="#demo">
+                <i class="bi bi-card-text"></i> Explore Menu
+            </button>
+        </div>
+    </section>
+
+    <main class="container mb-5">
+        <div class="row g-4 text-center">
+            <div class="col-md-4">
+                <div class="category-card h-100 d-flex flex-column align-items-center justify-content-between">
+                    <div>
+                        <div class="fs-1 icon-blue mb-2">
+                            <i class="bi bi-laptop"></i>
+                        </div>
+                        <h2 class="h4 fw-bold">Laptops</h2>
+                        <p class="text-secondary small">Powerful laptops for work and study.</p>
+                    </div>
+                    <button class="btn btn-outline-blue px-4 mt-3">Explore</button>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="category-card h-100 d-flex flex-column align-items-center justify-content-between">
+                    <div>
+                        <div class="fs-1 icon-green mb-2">
+                            <i class="bi bi-phone"></i>
+                        </div>
+                        <h2 class="h4 fw-bold">Smartphones</h2>
+                        <p class="text-secondary small">Latest smartphones and accessories.</p>
+                    </div>
+                    <button class="btn btn-outline-green px-4 mt-3">Explore</button>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="category-card h-100 d-flex flex-column align-items-center justify-content-between">
+                    <div>
+                        <div class="fs-1 icon-red mb-2">
+                            <i class="bi bi-controller"></i>
+                        </div>
+                        <h2 class="h4 fw-bold">Gaming</h2>
+                        <p class="text-secondary small">Everything you need for gaming.</p>
+                    </div>
+                    <button class="btn btn-outline-red px-4 mt-3">Explore</button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+
+</html>

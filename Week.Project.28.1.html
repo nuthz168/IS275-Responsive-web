@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/dist/css/bootstrap.min.css">
+    <script src="assets/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="assets/bootstrap-icons/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/Style.css">
+    <style>
+        .bg-cmu-blue {
+            background-color: #0756a6;
+        }
+
+        .bg-cmu-yellow {
+            background-color: #f5c400;
+        }
+
+        .text-cmu-blue {
+            color: #0756a6 !important;
+        }
+
+        .text-cmu-yellow {
+            color: #f5c400 !important;
+        }
+
+        .btn-cmu {
+            background-color: #f5c400;
+            color: #111;
+            border: none;
+            font-weight: 600;
+        }
+
+        .btn-cmu:hover {
+            background-color: #e0b300;
+            color: #111;
+        }
+
+        .cover {
+            min-height: 600px;
+            background: linear-gradient(rgba(0, 55, 110, .72), rgba(0, 55, 110, .72)),
+                url(assets/slide/4.jpg) center/cover;
+        }
+
+        .section-title {
+            position: relative;
+            display: inline-block;
+            font-weight: 700;
+        }
+
+        .section-title::after {
+            content: "";
+            display: block;
+            width: 55px;
+            height: 4px;
+            background-color: #f5c400;
+            margin-top: 5px;
+        }
+
+        .program-card {
+            transition: 0.25s;
+        }
+
+        .program-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .program-icon {
+            width: 65px;
+            height: 65px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background-color: #0756a61a;
+            color: #0756a6;
+            font-size: 28px;
+        }
+
+        .campus-img {
+            height: 220px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <div class="bg-primary text-white py-2 small">
+        <div class="container d-flex justify-content-between ">
+            <div>
+                <span class="me-3">
+                    <i class="bi bi-telephone-fill me-2"></i>
+                    +855 10 610 087
+                </span>
+                <span>
+                    <i class="bi bi-envelope me-2"></i>
+                    info@cmu.edu.kh
+                </span>
+            </div>
+            <div>
+                <a href="#" class="me-3 text-white text-decoration-none">Student Profile</a>
+                <a href="#" class="me-3 text-white text-decoration-none">CMU </a>
+                <!-- <a href="#" class="me-3 text-white text-decoration-none">Student Profile</a> -->
+                <a href="#" class="me-3 text-white text-decoration-none">Library</a>
+            </div>
+        </div>
+    </div> <!-- end Top Bar -->
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm">
+        <div class="container">
+            <a href="#" class="navbar-brand d-flex align-items-center">
+                <div class="bg-cmu-blue text-white rounded-circle d-flex align-items-center 
+                justify-content-center me-2" style="width: 60px;height: 60px;">
+                    <strong>CMU</strong>
+                </div>
+                <div>
+                    <div class="fw-bold text-cmu-blue">CAMBODIAN MEKONG</div>
+                    <small class="text-secondary">UNIVERSITY</small>
+                </div>
+            </a>
+            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="maiNav">
+                <ul class="navbar-nav align-items-conter ms-auto">
+                    <li class="nav-items">
+                        <a href="#" class="nav-link text-cmu-blue fw-semibold active">Home</a>
+                    </li>
+                    <li class="nav-items dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">About</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#" class="dropdown-items">About CMU</a></li>
+                            <li><a href="#" class="dropdown-items">Vision & Mission</a></li>
+                            <li><a href="#" class="dropdown-items">Iniversity Leadership</a></li>
+                            <li><a href="#" class="dropdown-items">Accreditation</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-items dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Academic</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#" class="dropdown-items">Faculties</a></li>
+                            <li><a href="#" class="dropdown-items">Indergraduate Program</a></li>
+                            <li><a href="#" class="dropdown-items">Graduate Program </a></li>
+                            <li><a href="#" class="dropdown-items">Academic Calender</a></li>
+
+                        </ul>
+                    </li>
+                    <li class="nav-items">
+                        <a href="#" class="nav-link">Admissions</a>
+                    </li>
+                    <li class="nav-items">
+                        <a href="#" class="nav-link">Research</a>
+                    </li>
+                    <li class="nav-items">
+                        <a href="#" class="nav-link">News</a>
+                    </li>
+                    <li class="nav-items">
+                        <a href="#" class="nav-link">Contact</a>
+                    </li>
+                    <li class="nav-items">
+                        <a href="#" class="btn btn-cmu fw-bold px-3 ms-3">Apply Now</a>
+                    </li>
+                </ul>
+            </div>
+        </div> <!-- container -->
+
+    </nav> <!-- end navbar -->
+
+    <div class="cover d-flex align-items-center">
+        <div class="container text-white">
+            <div class="row">
+                <div class="col-lg-8">
+                    <span class="badge bg-cmu-yellow text-dark px-2">WELCOME TO CMU</span>
+                    <h1 class="display-3 fw-bold mb-2 ">Building Knowledge</h1>
+                    <h1 class="display-3 fw-bold mb-2 text-cmu-yellow">Creating Futures</h1>
+                    <p class="lead">
+                        Cambodian Mekong University is committed to providing quality education, developing
+                        innoative knowlede, and preparing student for a successful future.
+                    </p>
+                    <a href="#" class="btn btn-cmu">Emlore programs</a>
+                    <a href="#" class="btn btn-outline-light">Discover</a>
+                </div>
+            </div> <!--end row-->
+        </div> <!--end container-->
+    </div> <!--end cover-->
+
+    <!-- Quick Access -->
+
+    <div class="py-4 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3">
+                    <a href="#" class="card border-0 shadow-sm h-100 text-decoration-none">
+                        <div class="card-body d-flex align-items-center">
+                            <i class="bi bi-mortarboard-fill fs-1 text-cmu-blue me-3"></i>
+                            <div>
+                                <h6 class="text-dark mb-1">Admission</h6>
+                                <small class="text-secondary">Smart Your journey</small>
+                            </div>
+                        </div>
+                    </a>
+                </div> <!--end col-lg -3-->
+                <div class="col-lg-3">
+                    <a href="#" class="card border-0 shadow-sm h-100 text-decoration-none">
+                        <div class="card-body d-flex align-items-center">
+                            <i class="bi bi-book-fill fs-1 text-cmu-blue me-3"></i>
+                            <div>
+                                <h6 class="text-dark mb-1">Program</h6>
+                                <small class="text-secondary">Explore Your programs</small>
+                            </div>
+                        </div>
+                    </a>
+                </div> <!--end col-lg -3-->
+                <div class="col-lg-3">
+                    <a href="#" class="card border-0 shadow-sm h-100 text-decoration-none">
+                        <div class="card-body d-flex align-items-center">
+                            <i class="bi bi-laptop-fill fs-1 text-cmu-blue me-3"></i>
+                            <div>
+                                <h6 class="text-dark mb-1">Student Portal</h6>
+                                <small class="text-secondary">Access Your account</small>
+                            </div>
+                        </div>
+                    </a>
+                </div> <!--end col-lg -3-->
+                <div class="col-lg-3">
+                    <a href="#" class="card border-0 shadow-sm h-100 text-decoration-none">
+                        <div class="card-body d-flex align-items-center">
+                            <i class="bi bi-journal-bookmark-fill fs-1 text-cmu-blue me-3"></i>
+                            <div>
+                                <h6 class="text-dark mb-1">Digital Librarys</h6>
+                                <small class="text-secondary">Learn and discover </small>
+                            </div>
+                        </div>
+                    </a>
+                </div> <!--end col-lg -3-->
+            </div>
+        </div> <!--end container-->
+
+    </div> <!--end Quick-->
+
+    <div class="about py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <img src="assets/slide/4.jpg" alt="" class="img-fluid rounded-4 shadow">
+                </div><!-- end col-lg-6 -->
+                <div class="col-lg-6">
+                    <span class="text-cmu-blue fw-semibold d-flex">ABOUT CMU</span>
+                    <h2 class="text-cmu-blue section-title mb-3">Cambodain Mekong University</h2>
+                    <p class="lead">
+                        Empowering students through quality education, innovation and professional development.
+                    </p>
+                    <p>
+                        Cambodian Mekong University provides a dynamic learning environment where students can develop
+                        professional knowledge, practical skills and leadership capabilities.
+                    </p>
+                    <p>
+                        Our academic community connects education, research and industry to prepare graduates for
+                        Cambodia's rapidly changing economy.
+                    </p>
+                    <a href="#" class="btn btn-cmu px-4">
+                        Learn More
+                        <i class="bi bi-arrow-right ms-2"></i>
+                    </a>
+                </div><!-- end col-lg-6 -->
+            </div><!-- end row -->
+        </div><!-- end container -->
+    </div><!-- end about -->
+
+    <!-- statistic -->
+
+    <div class="bg-cmu-blue text-white py-5">
+        <div class="row text-center">
+            <div class="col-lg-3">
+                <i class="bi bi-people-fill fs-1 text-warning"></i>
+                <h2 class="display-5 fw-bold">5,00+</h2>
+                <p>Student</p>
+            </div>
+            <div class="col-lg-3">
+                <i class="bi bi-book-fill fs-1 text-warning"></i>
+                <h2 class="display-5 fw-bold">1,00+</h2>
+                <p>Academic Program</p>
+            </div>
+            <div class="col-lg-3">
+                <i class="bi bi-person-workspace fs-1 text-warning"></i>
+                <h2 class="display-5 fw-bold">2,00+</h2>
+                <p>Lecturers</p>
+            </div>
+            <div class="col-lg-3">
+                <i class="bi bi-award-fill fs-1 text-warning"></i>
+                <h2 class="display-5 fw-bold">41,00+</h2>
+                <p>Graduate</p>
+            </div>
+        </div>
+    </div> <!--end cmu blue-->
+
+    <!-- Class Program -->
+
+    <div class="program py-5 bg-light">
+        <div class="container">
+            <div class="text-center">
+                <span class="text-cmu-blue fw-bold">ACADEMICS</span>
+                <h2 class="section-title text-cmu-blue">Explore our Program</h2>
+                <p class="text-secondary mt-3">
+                    Discover programs designed to prepare student for today's professional world.
+                </p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm program-card h-100">
+                        <div class="card-body p-4">
+                            <div class="program-icon">
+                                <i class="bi bi-code-slash"></i>
+                            </div>
+                            <h4 class="text-cmu-blue mt-3">Information Technology</h4>
+                            <p class="text-secondary">Sofware development, web technologies, databases, networking,
+                                cloud comuting
+                                and arificial intelligence.
+                            </p>
+                            <a href="#" class="text-cmu-blue fw-semibold text-decoretion-none">
+                                View Program
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div> <!--col lg 4-->
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm program-card h-100">
+                        <div class="card-body p-4">
+                            <div class="program-icon">
+                                <i class="bi bi-briefcase-fill"></i>
+                            </div>
+                            <h4 class="text-cmu-blue mt-3">Business Administration </h4>
+                            <p class="text-secondary">Sofware development, web technologies, databases, networking,
+                                cloud comuting
+                                and arificial intelligence.
+                            </p>
+                            <a href="#" class="text-cmu-blue fw-semibold text-decoretion-none">
+                                View Program
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div> <!--col lg 4-->
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm program-card h-100">
+                        <div class="card-body p-4">
+                            <div class="program-icon">
+                                <i class="bi bi-cash-stack"></i>
+                            </div>
+                            <h4 class="text-cmu-blue mt-3">Finance & Accouting</h4>
+                            <p class="text-secondary">Sofware development, web technologies, databases, networking,
+                                cloud comuting
+                                and arificial intelligence.
+                            </p>
+                            <a href="#" class="text-cmu-blue fw-semibold text-decoretion-none">
+                                View Program
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div> <!--col lg 4-->
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm program-card h-100">
+                        <div class="card-body p-4">
+                            <div class="program-icon">
+                                <i class="bi bi-cpu-fill"></i>
+                            </div>
+                            <h4 class="text-cmu-blue mt-3">Engineering</h4>
+                            <p class="text-secondary">Sofware development, web technologies, databases, networking,
+                                cloud comuting
+                                and arificial intelligence.
+                            </p>
+                            <a href="#" class="text-cmu-blue fw-semibold text-decoretion-none">
+                                View Program
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div> <!--col lg 4-->
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm program-card h-100">
+                        <div class="card-body p-4">
+                            <div class="program-icon">
+                                <i class="bi bi-translate"></i>
+                            </div>
+                            <h4 class="text-cmu-blue mt-3">English Studies</h4>
+                            <p class="text-secondary">Sofware development, web technologies, databases, networking,
+                                cloud comuting
+                                and arificial intelligence.
+                            </p>
+                            <a href="#" class="text-cmu-blue fw-semibold text-decoretion-none">
+                                View Program
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div> <!--col lg 4-->
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm program-card h-100">
+                        <div class="card-body p-4">
+                            <div class="program-icon">
+                                <i class="bi bi-mortarboard-fill"></i>
+                            </div>
+                            <h4 class="text-cmu-blue mt-3">Graduate Studies</h4>
+                            <p class="text-secondary">Sofware development, web technologies, databases, networking,
+                                cloud comuting
+                                and arificial intelligence.
+                            </p>
+                            <a href="#" class="text-cmu-blue fw-semibold text-decoretion-none">
+                                View Program
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div> <!--col lg 4-->
+            </div> <!--row g-4-->
+        </div>
+    </div> <!--end program py-5-->
+
+    <div class="why p-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-5">
+                    <span class="text-cmu-blue fw-semibold">
+                        WHY CHOOSE CMU
+                    </span>
+                    <h2 class="section-title text-cmu-blue mt-2 nb-4">Lead Today. Lead Tomorrow</h2>
+                    <p class="text-secondary">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Exercitationem at distinctio, inventore
+                        omnis id incidunt quas voluptatibus minus voluptatum porro sequi, dignissimos dolore obcaecati.
+                        Debitis fugiat dolorem qui excepturi distinctio.
+                    </p>
+                    <a href="#" class="btn btn-cmu">Discover CMU</a>
+                </div> <!--col-lg-5-->
+                <div class="col-lg-7">
+                    <div class="row g-4">
+                        <div class="col-lg-6">
+                            <div class="d-flex">
+                                <i class="bi bi-check-circle-fill text-cmu-blue fs-3 me-2"></i>
+                                <div>
+                                    <h5>Quality Education</h5>
+                                    <p class="text-secondary">
+                                        Learning focused on academic quality and practtical akill.
+                                    </p>
+                                </div>
+                            </div>
+                        </div> <!--end col lg 6-->
+                        <div class="col-lg-6">
+                            <div class="d-flex">
+                                <i class="bi bi-check-circle-fill text-cmu-blue fs-3 me-2"></i>
+                                <div>
+                                    <h5>Moderm Technology</h5>
+                                    <p class="text-secondary">
+                                        Technology-supported learning for the digital generation.
+                                    </p>
+                                </div>
+                            </div>
+                        </div> <!--end col lg 6-->
+                        <div class="col-lg-6">
+                            <div class="d-flex">
+                                <i class="bi bi-check-circle-fill text-cmu-blue fs-3 me-2"></i>
+                                <div>
+                                    <h5>Industry connection </h5>
+                                    <p class="text-secondary">
+                                        Practical opportunities to connect students with industry.
+                                    </p>
+                                </div>
+                            </div>
+                        </div> <!--end col lg 6-->
+                        <div class="col-lg-6">
+                            <div class="d-flex">
+                                <i class="bi bi-check-circle-fill text-cmu-blue fs-3 me-2"></i>
+                                <div>
+                                    <h5>Student Development</h5>
+                                    <p class="text-secondary">
+                                        Supporting leadership, creativity and lifelong leaning.
+                                    </p>
+                                </div>
+                            </div>
+                        </div> <!--end col lg 6-->
+                    </div> <!--end row g-4-->
+                </div> <!--end col lg 7-->
+            </div>
+        </div>
+    </div> <!--end why p-5-->
+
+    <div class="research py-5 bg-light">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <img src="assets/slide/3.jpg" alt="" class="img-fluid rounded-4 shadow">
+                </div><!-- end col-lg-6 -->
+                <div class="col-lg-6">
+                    <span class="text-cmu-blue fw-semibold">RESEARCH & INNOVATION</span>
+                    <h2 class="section-title text-cmu-blue my-2">
+                        Creating Knowledge for a Better Future
+                    </h2>
+                    <div class="accordion" id="researchAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button type="button" class="accordion-button" data-bs-toggle="collapse"
+                                    data-bs-target="#researchOne">
+                                    Technology and Innovation
+                                </button>
+                            </h2>
+                            <div id="researchOne" class="accordion-collapse collapse show"
+                                data-bs-parent="#researchAccordion">
+                                <div class="accordion-body">
+                                    Research in software, artificial intelligence, data and emerging technologies.
+                                </div>
+                            </div>
+                        </div><!-- end accordion-item-->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button type="button" class="accordion-button collapsed" data-bs-toggle="collapse"
+                                    data-bs-target="#researchTwo">
+                                    Business and Economics
+                                </button>
+                            </h2>
+                            <div id="researchTwo" class="accordion-collapse collapse"
+                                data-bs-parent="#researchAccordion">
+                                <div class="accordion-body">
+                                    Research supporting business, entrepreneurship and economic development.
+                                </div>
+                            </div>
+                        </div><!-- end accordion-item-->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button type="button" class="accordion-button collapsed" data-bs-toggle="collapse"
+                                    data-bs-target="#researchThree">
+                                    Student Research
+                                </button>
+                            </h2>
+                            <div id="researchThree" class="accordion-collapse collapse"
+                                data-bs-parent="#researchAccordion">
+                                <div class="accordion-body">
+                                    Capstone projects, theses and student innovation initiatives.
+                                </div>
+                            </div>
+                        </div><!-- end accordion-item-->
+                    </div><!-- end accordion-->
+                </div><!-- end col-lg-6 -->
+            </div><!-- end row -->
+        </div><!--end container -->
+    </div><!-- end research -->
+    <div class="campus py-5">
+        <div class="container">
+            <div class="text-center">
+                <span class="text-cmu-blue fw-semibold">CAMPUS LIFE</span>
+                <h2 class="section-title text-cmu-blue">
+                    Experience University Life
+                </h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm h-100 program-card">
+                        <img src="assets/slide/4.jpg" alt="" class="card-img-top campus-img">
+                        <div class="card-body">
+                            <h5 class="text-cmu-blue">Student Community</h5>
+                            <p class="text-secondary">
+                                Connect, collaborate and build lifelong friendships.
+                            </p>
+                        </div>
+                    </div><!-- end card -->
+                </div><!-- end col-lg-4 -->
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm h-100 program-card">
+                        <img src="assets/slide/c3.jpg" alt="" class="card-img-top campus-img">
+                        <div class="card-body">
+                            <h5 class="text-cmu-blue">Campus</h5>
+                            <p class="text-secondary">
+                                Learning spaces designed for today's students.
+                            </p>
+                        </div>
+                    </div><!-- end card -->
+                </div><!-- end col-lg-4 -->
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm h-100 program-card">
+                        <img src="assets/slide/c1.jpg" alt="" class="card-img-top campus-img">
+                        <div class="card-body">
+                            <h5 class="text-cmu-blue">Learning Activities</h5>
+                            <p class="text-secondary">
+                                Workshops, events, competitions and extracurricular activities.
+                            </p>
+                        </div>
+                    </div><!-- end card -->
+                </div><!-- end col-lg-4 -->
+            </div><!-- end row -->
+        </div><!-- end container -->
+    </div><!-- end campus-->
+    <div class="admission p-5 bg-cmu-blue text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <span class="badge bg-cmu-yellow text-dark">ADMISSION OPEN</span>
+                    <h2 class="display-5 fw-bold mt-3 bg-cmu-blue">Start Your journey at CMU </h2>
+                    <p class="lead">Take the next step toward your academic and professional future.</p>
+                </div><!--col-lg-8-->
+                <div class="col-lg-4">
+                    <a href="#" class="btn btn-cmu btn-lg px-5">
+                        Apply Now
+                        <i class="bi bi-arrow-right ms-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div><!--admission p-5 bg-cmu-blue text-white-->
+    <div class="news p-5 bg-light">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-end">
+                <div>
+                    <span class="text-cmu-blue fw-semibold">NEWS & EVENS</span>
+                    <h2 class="section-title text-cmu-blue">Lastest News</h2>
+                </div>
+                <a href="#" class="btn btn-outline-primary">View All News</a>
+            </div><!--end flex-->
+            <div class="row mt-4">
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <img src="assets/slide/4.jpg" alt="" class="card-img-top campus-img">
+                        <div class="card-body">
+                            <small class="text-cmu-blue">
+                                <i class="bi bi-calendar3 me-1"></i>
+                                15 September 2026
+                            </small>
+                            <h5 class="mt-3">University Academic Orientation</h5>
+                            <p class="text-secondary ">
+                                CMU welcomes new students and introduces them to university life and academic programs.
+                            </p>
+                            <a href="#" class="text-cmu-blue fw-semibold text-decoration-none">
+                                Read More
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <img src="assets/slide/4.jpg" alt="" class="card-img-top campus-img">
+                        <div class="card-body">
+                            <small class="text-cmu-blue">
+                                <i class="bi bi-calendar3 me-1"></i>
+                                05 September 2026
+                            </small>
+                            <h5 class="mt-3">Technology & Innovation Conference</h5>
+                            <p class="text-secondary ">
+                                Students and lecturers participate in discussions about technology and innovation.
+                            </p>
+                            <a href="#" class="text-cmu-blue fw-semibold text-decoration-none">
+                                Read More
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <img src="assets/slide/2.jpg" alt="" class="card-img-top campus-img">
+                        <div class="card-body">
+                            <small class="text-cmu-blue">
+                                <i class="bi bi-calendar3 me-1"></i>
+                                28 August 2026
+                            </small>
+                            <h5 class="mt-3">Student Innovation Competition</h5>
+                            <p class="text-secondary ">
+                                Student Innovation Competition
+                            </p>
+                            <a href="#" class="text-cmu-blue fw-semibold text-decoration-none">
+                                Read More
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div><!--end row-->
+        </div><!--container-->
+    </div><!--New-->
+
+    <div class="contact py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-5">
+                    <span class="text-cmu-blue fw-semibold">CONTACT US</span>
+                    <h2 class="section-title text-cmu-blue">We'd Love to Hear From You </h2>
+                    <p class="text-secondary">
+                        Have questions about admissions, programs or university services? Contact CMU.
+                    </p>
+                    <div class="d-flex">
+                        <div class="program-icon me-3">
+                            <i class="bi bi-geo-alt-fill"></i>
+                        </div>
+                        <div>
+                            <h6>Adress</h6>
+                            <p class="text-secondary">
+                                Phnom Penh, Cambodia
+                            </p>
+                        </div>
+                    </div><!--end d-flex-->
+                    <div class="d-flex mt-4">
+                        <div class="program-icon me-3">
+                            <i class="bi bi-telephone"></i>
+                        </div>
+                        <div>
+                            <h6>Phone</h6>
+                            <p class="text-secondary">
+                                +855 10321466
+                            </p>
+                        </div>
+                    </div><!--end d-flex-->
+                    <div class="d-flex mt-4">
+                        <div class="program-icon me-3">
+                            <i class="bi bi-envelope"></i>
+                        </div>
+                        <div>
+                            <h6>Email</h6>
+                            <p class="text-secondary">
+                                info@cmu.kh
+                            </p>
+                        </div>
+                    </div><!--end d-flex-->
+                </div><!--col-lg-5-->
+                <div class="col-lg-7">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body">
+                            <h4 class="text-cmu-blue mb-4">Send Us Message</h4>
+                            <div class="row g-3">
+                                <div class="col-lg-6">
+                                    <label class="form-lable">Full Name</label>
+                                    <input type="text" class="form-control" placeholder="Your Name">
+                                </div><!--end col-lg-6-->
+                                <div class="col-lg-6">
+                                    <label class="form-lable"> Email</label>
+                                    <input type="text" class="form-control" placeholder="namanut23@.com">
+                                </div><!--end col-lg-6-->
+                                <div class="col-lg-12">
+                                    <label class="form-lable"> Subject</label>
+                                    <input type="text" class="form-control" placeholder="Messege subject">
+                                </div><!--end col-lg-12-->
+                                <div class="col-lg-12">
+                                    <label class="form-lable"> Message</label>
+                                    <textarea class="form-control" rows="5" placeholder="Write your message"></textarea>
+                                </div><!--end col-lg-12-->
+                                <div class="col-lg-12">
+                                    <button class="btn btn-cmu px-4">
+                                        Send Message
+                                        <i class="bi bi-send-fill ms-2"></i>
+                                    </button>
+                                </div><!--end col-lg-12-->
+                            </div><!--end row g-3-->
+                        </div><!--end card-body-->
+                    </div><!--card border-0 shadow-sm-->
+                </div><!--end col-lg-7-->
+            </div>
+        </div><!--container-->
+    </div><!--end contact py-5-->
+    <footer class="bg-dark text-white pt-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="bg-cmu-blue rounded-circle d-flex justify-content-center align-items-center me-2"
+                            style="width: 50px; height: 50px;">
+                            <strong>CMU</strong>
+                        </div>
+                        <div>
+                            <h5 class="mb-0">Cambodai Mekong</h5>
+                            <small class="text-warning">UNIVERSITY</small>
+                        </div>
+                    </div><!--end d-flex-->
+                    <p class="text-secondary">
+                        CMU welcomes new students and introduces them to university life and academic programs.
+                    </p>
+                    <div class="d-flex gap-2">
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                            <i class="bi bi-youtube"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                            <i class="bi bi-telegram"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+                    </div>
+                </div><!--col-lg-4-->
+                <div class="col-lg-2 col-6">
+                    <h6 class="text-warning fw-semibold">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-white">About CMU</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-white">Programs</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-white">AdmissionU</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-white">News</a></li>
+                    </ul>
+                </div> <!--end col-lg-2-->
+                <div class="col-lg-2 col-6">
+                    <h6 class="text-warning fw-semibold">Services</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-white">Student Portal</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-white">LMS</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-white">Library</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-white">Email</a></li>
+                    </ul>
+                </div> <!--end col-lg-2-->
+                <div class="col-lg-4">
+                    <h6 class="text-warning fw-semibold">Contact Information</h6>
+                    <p class="text-secondary">
+                        <i class="bi bi-geo-alt-fill">
+                            Phnom Penh, Cambodai
+                        </i>
+                    </p>
+                    <p class="text-secondary">
+                        <i class="bi bi-telephone-fill">
+                            +855 123654789
+                        </i>
+                    </p>
+                    <p class="text-secondary">
+                        <i class="bi bi-envelope-fill">
+                            info@cmu.edu.kh
+                        </i>
+                    </p>
+                    <p class="text-secondary">
+                        <i class="bi bi-clock-fill">
+                            Monday - Friday: 8:00 AM - 5:00 PM
+                        </i>
+                    </p>
+                </div>
+                <hr>
+                <div class="d-flex justify-content-between mb-4">
+                    <p class="text-secondary mb-0">
+                        .2026 Combodai Mekong University. All Rights Reserved.
+                    </p>
+                    <div>
+                        <a href="#" class="text-white text-decoration-none me-4">Privacy Policy</a>
+                        <a href="#" class="text-white text-decoration-none">Terms & Conditions</a>
+                    </div>
+                </div>
+            </div><!--row g-4-->
+        </div><!--end container-->
+    </footer>
+    <a href="#" class="btn btn-cmu position-fixed bottom-0 end-0 mb-4 me-4 rounded-circle shadow">
+        <i class="bi bi-arrow-up"></i>
+    </a>
+
+
+</body>
+
+</html>

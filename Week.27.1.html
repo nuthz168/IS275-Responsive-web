@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/dist/css/bootstrap.min.css">
+    <script src="assets/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="assets/bootstrap-icons/font/bootstrap-icons.css">
+    <style>
+        .profile-icon {
+            width: 90px;
+            height: 90px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+</head>
+
+<body class="bg-light">
+    <!-- Header -->
+    <div class="bg-primary text-white py-4 shadow">
+        <div class="container">
+            <div class="d-flex align-items-center">
+                <i class="bi bi-mortarboard-fill bg-warning fs-1 rounded-circle profile-icon text-dark me-2"></i>
+                <div>
+                    <h2 class="fw-bold mb-1">Teacher Profile</h2>
+                    <p class="text-white-50 mb-0">
+                        Create and manage teacher information
+                    </p>
+                </div>
+            </div> <!-- end d-flex -->
+        </div> <!-- end container -->
+    </div> <!-- end header -->
+
+    <div class="container my-3">
+        <div class="row justify-between alig-items-center">
+            <div class="col-lg-10">
+                <div class="card border-0 shadow">
+                    <div
+                        class="card-header bg-primary text-white py-3 d-flex justify-content-between align-items-center">
+                        <h4>
+                            <i class="bi bi-person-badge-fill text-warning"> </i>
+                            Teacher Information
+                        </h4>
+                        <span class="badge bg-warning text-dark">New Teacher</span>
+                    </div>
+
+                    <div class="card-body-center p-4">
+                        <div class="text-center">
+                            <i
+                                class="bi bi-person-fill bg-warning fs-1 rounded-circle profile-icon text-white mx-auto"></i>
+                            <h5 class="fw-bold mb-1 mt-3 ">Teacher Photo</h5>
+                            <p class="text-muted">
+                                Upload a proessional profile photo
+                            </p>
+                            <input type="file" class="form-control" accept="image/*">
+                        </div>
+                        <div class="border-start my-3 border-4 ps-3 border-warning">
+                            <h5 class="fw-bold">Person Information</h5>
+                            <p class="text-muted small mb-0">
+                                Basic information about the teacher
+                            </p>
+                        </div>
+                        <div class="row g-3">
+                            <div class="col-lg-6">
+                                <label class="form-lable fw-bold">Teacher ID</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-primary text-white">
+                                        <i class="bi bi-person-vcard"></i>
+                                    </span>
+                                    <input type="text" class="form-control" placeholder="e.g T2026001">
+                                </div>
+
+                            </div>
+                            <div class="col-lg-6">
+                                <label class="form-lable fw-bold">Gender</label>
+                                <select class="form-select">
+                                    <option selected disabled>Select Gener</option>
+                                    <option>Male</option>
+                                    <option>Male</option>
+                                </select>
+                            </div>
+                            <div class="col-lg-6">
+                                <label class="form-lable fw-bold">Fist Name</label>
+                                <div class="input-group">
+
+                                    <input type="text" class="form-control" placeholder="Enter fist name">
+                                </div>
+
+                            </div>
+                            <div class="col-lg-6">
+                                <label class="form-lable fw-bold">last Name </label>
+                                <div class="input-group">
+
+                                    <input type="text" class="form-control" placeholder="Enter last name">
+                                </div>
+
+                            </div>
+                            <div class="col-lg-6">
+                                <label class="form-lable fw-bold">dae of Birth</label>
+                                <div class="input-group">
+
+                                    <input type="date" class="form-control" placeholder="e.g T2026001">
+                                </div>
+
+                            </div>
+                            <div class="col-lg-6">
+                                <label class="form-lable fw-bold">Teacher ID</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-primary text-white">
+                                        <i class="bi bi-telephone vcard"></i>
+                                    </span>
+                                    <input type="text" class="form-control" placeholder="12123456789">
+                                </div>
+                            </div>
+                            <div class=" d-flex align-items-center mt-4 mb-2">
+                                <hr class="flex-grow-1">
+                                <span class="text-primary fw-bold px-3">
+                                    CONTACT & WORK
+                                </span>
+                                <hr class="flex-grow-1">
+                            </div>
+                        </div>
+                        <div class="row g-3">
+                            <div class="col-lg-6">
+                                <label class="form-lable fw-bold">Email Address</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-primary text-white">
+                                        <i class="bi bi-envelope-fill "></i>
+                                    </span>
+                                    <input type="text" class="form-control" placeholder="namanuth00@gmail.com">
+                                </div>
+
+                            </div>
+                            <div class="col-lg-6 mt-3">
+                                <label class="form-lable fw-bold">Department</label>
+                                <select class="form-select">
+                                    <option selected disabled>Select Department</option>
+                                    <option>IT</option>
+                                    <option>Website</option>
+                                </select>
+                            </div>
+                            <div class="col-lg-6">
+                                <label class="form-lable fw-bold">Position</label>
+                                <select class="form-select">
+                                    <option selected disabled>Select Position</option>
+                                    <option>IT</option>
+                                    <option>Website</option>
+                                </select>
+                            </div>
+                            <div class="col-lg-6">
+                                <label class="form-lable fw-bold">Specialization</label>
+                                <label class="form-lable fw-bold">Fist Name</label>
+                                <div class="input-group">
+
+                                    <input type="text" class="form-control" placeholder="e.g Development">
+                                </div>
+
+                            </div>
+                            <div class="col-lg-6">
+                                <label class="form-lable fw-bold">Jioning Birth</label>
+                                <div class="input-group">
+
+                                    <input type="date" class="form-control" placeholder="e.g T2026001">
+                                </div>
+
+                            </div>
+                            <div class="col-lg-6">
+                                <label class="form-lable fw-bold">Year of Experience</label>
+                                <div class="input-group">
+                                    <input type="text" class="form-control" placeholder="e.g">
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <label class="form-lable fw-bold">Office Room</label>
+                                <div class="input-group">
+                                    <input type="text" class="form-control" placeholder="e.g Room 305">
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <label class="form-lable fw-bold">Highest Education</label>
+                                <select class="form-select">
+                                    <option selected disabled>Select Education</option>
+                                    <option>IT</option>
+                                    <option>Website</option>
+                                </select>
+                            </div>
+                            <div class="col-lg-12 mt-4">
+                                <label class="form-label fw-bold">Address</label>
+                                <textarea class="form-control" placeholder="Enter teacher addresss" rows="3"></textarea>
+                            </div> <!-- col-lg-12 -->
+                            <div class="col-lg-12">
+                                <label class="form-label fw-bold">Teaching Skill</label>
+                                <div class="row">
+                                    <div class="col-lg-3">
+                                        <div class="form-check">
+                                            <input type="checkbox" class="form-check-input">
+                                            <label class="form-check-label">
+                                                Web Development
+                                            </label>
+                                        </div>
+                                    </div> <!-- col-lg-3 -->
+                                    <div class="col-lg-3">
+                                        <div class="form-check">
+                                            <input type="checkbox" class="form-check-input">
+                                            <label class="form-check-label">
+                                                Porgramming
+                                            </label>
+                                        </div>
+                                    </div> <!-- col-lg-3 -->
+                                    <div class="col-lg-3">
+                                        <div class="form-check">
+                                            <input type="checkbox" class="form-check-input">
+                                            <label class="form-check-label">
+                                                Database
+                                            </label>
+                                        </div>
+                                    </div> <!-- col-lg-3 -->
+                                    <div class="col-lg-3">
+                                        <div class="form-check">
+                                            <input type="checkbox" class="form-check-input">
+                                            <label class="form-check-label">
+                                                AI / Machine Learning
+                                            </label>
+                                        </div>
+                                    </div> <!-- col-lg-3 -->
+                                    <div class="col-lg-12 mt-4">
+                                        <label class="form-label fw-bold">About Teacher</label>
+                                        <textarea class="form-control" placeholder="Write short teacher biography"
+                                            rows="3"></textarea>
+                                    </div> <!-- col-lg-12 -->
+
+                                    <div class="col-lg-12 mt-3">
+                                        <label class="form-label fw-bold">Teacher Status</label>
+                                        <div class="form-check form-check-inline">
+                                            <input type="radio" class="form-check-input" name="status" checked>
+                                            <label class="form-check-label">Active</label>
+                                        </div>
+                                        <div class="form-check form-check-inline">
+                                            <input type="radio" class="form-check-input" name="Status">
+                                            <label class="form-check-label">Inactive</label>
+                                        </div>
+                                    </div> <!-- col-lg-12 -->
+                                    <div class="col-lg-12 text-end">
+                                        <button type="button" class="btn btn-outline-secondary">
+                                            <i class="bi bi-check-circle"></i>
+                                            Create Teacher
+                                        </button>
+                                    </div>
+                                    <div class="card-footer bg-primary text-white text-center">
+                                        <small>
+                                            <i class="bi bi-shield-check text-warning"></i>
+                                            Teacher Management System
+                                        </small>
+                                    </div>
+                                </div> <!-- row -->
+                            </div> <!-- col-lg-12 -->
+                        </div> <!-- end row -->
+                    </div> <!-- card-body -->
+                </div> <!--  card-->
+            </div> <!-- col-10 -->
+        </div> <!-- row -->
+    </div>
+</body>
+
+</body>
+
+</html>

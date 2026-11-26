@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/dist/css/bootstrap.min.css">
+    <script src="assets/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="assets/bootstrap-icons/font/bootstrap-icons.css">
+</head>
+
+<body>
+    <div class="container">
+        <form>
+            <div class="my-3">
+                <label for="fName" class="form-label">First Name</label>
+                <input type="text" id="fName" class="form-control">
+            </div>
+            <div class="mb-3">
+                <label for="lName" class="form-label">Last Name</label>
+                <input type="text" id="lName" class="form-control">
+            </div>
+            <!-- Gender -->
+            <div class="mb-3">
+                <label for="gender" class="form-label">Gender</label>
+                <select id="gender" class="form-select">
+                    <option value="M">Male</option>
+                    <option value="F">Male</option>
+                </select>
+                <!-- Date  -->
+                <div class="mb-3">
+                    <label for="dob" class="form-label">Date of Birth</label>
+                    <input type="date" id="dob" class="form-control">
+                </div>
+                <!-- Skill choes -->
+                <div class="mb-3">
+                    <label for="skill" class="form-label">Skill</label>
+                    <div>
+                        <input type="checkbox" id="skill" class="form-check-input">
+                        <label class="form-check-label me-4">HTML</label>
+                        <input type="checkbox" id="skill" class="form-check-input">
+                        <label class="form-check-label me-4">CSS</label>
+                        <input type="checkbox" id="skill" class="form-check-input">
+                        <label class="form-check-label me-4">JavScript</label>
+                        <input type="checkbox" id="skill" class="form-check-input" checked>
+                        <label class="form-check-label me-4">Bootstrap</label>
+                    </div>
+                    <!-- married -->
+                    <div class="mb-3">
+                        <label for="status" class="form-label fw-semibold">Status</label>
+                        <div>
+                            <input type="radio" class="form-check-input" name="rdStatus" checked>
+                            <label class="form-check-label me-4">Single</label>
+                            <input type="radio" class="form-check-input" name="rdStatus">
+                            <label class="form-check-label me-4">Married</label>
+                        </div>
+                    </div>
+                    <!-- from-switch -->
+                    <div class="mb-3">
+                        <div class="form-check form-switch">
+                            <input type="checkbox" id="confirm" class="form-check-input">
+                            <label class="form-check-label">Confirm condition.............</label>
+                        </div>
+                    </div>
+                    <!-- save group-->
+                    <div class="input-group">
+                        <button type="button" class="btn btn-outline-primary">SAVE</button>
+                        <button type="button" class="btn btn-outline-warning">CLEAR</button>
+                    </div>
+                </div>
+        </form>
+    </div>
+</body>
+
+</html>
